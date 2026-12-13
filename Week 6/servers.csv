@@ -1,0 +1,7 @@
+hostname,used_gb,total_gb
+srv-01,87,120
+srv-02,110,120
+srv-03,130,120
+srv-04,40,250
+srv-05,240,250
+srv-06,255,250
